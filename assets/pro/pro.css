@@ -1,0 +1,17 @@
+/* broadcast edition additions; everything else comes from app.css */
+.pro .ft-stage canvas.ft-canvas{touch-action:pan-y}
+.pro .ft-clubs{max-width:min(62vw,860px);overflow-x:auto;scrollbar-width:none}.pro .ft-clubs::-webkit-scrollbar{display:none}.pro .ft-clubs button{min-width:52px;flex:0 0 auto;padding:.35rem .5rem}
+.pro .ft-swing{touch-action:none}
+.pro .ft-mute{background:none;border:0;color:#fff;width:44px;height:44px;margin:-6px -8px -6px 2px;display:grid;place-items:center;cursor:pointer}.pro .ft-mute .off,.pro .ft-mute[aria-pressed=true] .on{display:none}.pro .ft-mute[aria-pressed=true] .off{display:inline}
+.pro .ft-full{background:none;border:0;color:#fff;width:40px;height:44px;margin:-6px -6px -6px -4px;display:grid;place-items:center;cursor:pointer}.pro .ft-stage:fullscreen{height:100vh}
+.pro .ft-cap{display:none!important}
+.pro .ft-opts{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap;margin-bottom:.35rem}
+.pro .ft-spin{display:flex;background:#0a1e16cc;border-radius:999px;padding:2px;gap:2px}.pro .ft-spin button{border:0;background:none;color:#cfd8cd;font:600 .78rem var(--sans);padding:.3rem .65rem;border-radius:999px;cursor:pointer}.pro .ft-spin button.on{background:#c8a45d;color:#0a1e16}
+.pro .ft-nines{display:flex;gap:.5rem;margin:.75rem 0 .25rem;flex-wrap:wrap}.pro .ft-nines button{padding:.45rem 1rem;border:1.5px solid #0a1e1633;background:#fff;color:#0a1e16;font:600 .9rem var(--sans);border-radius:999px;cursor:pointer}.pro .ft-nines button.on{background:var(--club);border-color:var(--club);color:#fff}
+.pro .ft-holes{overflow-x:auto;scrollbar-width:none}.pro .ft-holes::-webkit-scrollbar{display:none}.pro .ft-holes button{flex:1 0 auto;padding:.7rem .9rem .8rem;gap:.55rem;position:relative}.pro .ft-holes button[hidden]{display:none}.pro .ft-holes b{font-size:2rem}
+.pro .ft-holes i{font:600 .95rem/1.7rem var(--mono);min-width:1.7rem;text-align:center;color:#fff}.pro .ft-holes i:empty{display:none}.pro .ft-holes i.u{background:#b3392f;border-radius:50%}.pro .ft-holes i.o{outline:1.5px solid #9fb0a2}
+.pro .ft-end{width:min(480px,94%);padding:1.5rem}.pro .ft-end h3{font-size:2.5rem}.pro .ft-end .row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 .5rem}.pro .ft-end .row button{flex:1;margin:0}.pro .ft-end .b2{background:var(--club);color:#fff}
+.pro .ft-end .b{background:none;color:var(--club);border:1.5px solid var(--club)}.pro .ft-end.all .b{background:var(--club);color:#fff}.pro .ft-end.all .b2{background:none;color:var(--club)}
+.ft-sc{border-collapse:collapse;width:100%;font:500 .82rem var(--mono);table-layout:fixed}.ft-sc th{text-align:left;font:600 .8rem var(--sans);width:2.7rem}.ft-sc td{text-align:center;padding:.28rem 0;border-left:1px solid #0a1e1622}.ft-sc td:last-child{width:3rem;font-weight:600}.ft-sc tr+tr{border-top:1px solid #0a1e1622}.ft-sc .me td{font-weight:600}.ft-sc .u{color:#b3392f}.ft-sc .o{color:#38548a}
+@media(max-width:1100px){.pro .ft-clubs{max-width:calc(100vw - 210px)}}
+@media(max-width:700px){.pro .ft-clubs{max-width:none}.pro .ft-clubs button{min-width:46px}.pro .ft-cap{left:8px;right:8px;transform:none;bottom:176px;max-width:none;font-size:.88rem;padding:.4rem .7rem;margin-right:112px}.pro .ft-mute{margin:-4px -6px -4px 0}.pro .ft-full{display:none}.pro .ft-tr svg:not(button svg){width:24px}.pro .ft-tl{padding-right:.5rem;gap:.5rem}.pro .ft-meta{font-size:.62rem;letter-spacing:-.02em}.pro .ft-holes button{padding:.6rem .7rem}.pro .ft-holes b{font-size:1.6rem}.pro .ft-end{padding:1.1rem}.pro .ft-end h3{font-size:2rem}.ft-sc{font-size:.74rem}}
